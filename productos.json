@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "nombre": "Cama rectangular para perros",
+    "descripcion": "Cama cómoda y resistente diseñada para el descanso diario de tu perro. Un accesorio sencillo y práctico para cualquier rincón de tu hogar.",
+    "foto": "https://cf.cjdropshipping.com/17932320/b1f654d2-66d9-4217-aebb-9c1e53bf2b9d.jpg",
+    "precio": 54.99,
+    "pago": "",
+    "id_cj": "2115692529074884609",
+    "coste": 18.73
+  },
+  {
+    "nombre": "Felpudo con forma de perro",
+    "descripcion": "Un felpudo divertido y acogedor para dar la bienvenida a casa. Ideal para los amantes de los perros que buscan un detalle original en su entrada.",
+    "foto": "https://cf.cjdropshipping.com/17932320/06b983a6-972b-4921-8d63-f33379d671c4.jpg",
+    "precio": 31.99,
+    "pago": "",
+    "id_cj": "2115685894135300098",
+    "coste": 6.64
+  },
+  {
+    "nombre": "Cama para mascotas confortable",
+    "descripcion": "Cama acogedora para perros y gatos, disponible en dos colores. Ideal para ofrecer un descanso cómodo a tu mascota.",
+    "foto": "https://cf.cjdropshipping.com/17933184/e525e758-b479-487e-8ac6-f8549a974f3f.jpg",
+    "precio": 55.99,
+    "pago": "",
+    "id_cj": "2116018162809044994",
+    "coste": 19.57
+  },
+  {
+    "nombre": "Transportín Transparente Gris XL",
+    "descripcion": "Transportín espacioso en color gris con diseño transparente para que tu mascota viaje cómoda y con visibilidad. Ideal para traslados seguros manteniendo una buena ventilación.",
+    "foto": "https://cf.cjdropshipping.com/17933184/511a255d-2397-4752-9c43-ceb15b993c32.jpg",
+    "precio": 55.99,
+    "pago": "",
+    "id_cj": "2116018440433102850",
+    "coste": 19.57
+  },
+  {
+    "nombre": "Colgante Cama para Gatos",
+    "descripcion": "Un accesorio decorativo ideal para los amantes de los felinos. Perfecto para añadir un toque personal y original a tu estilo diario.",
+    "foto": "https://cf.cjdropshipping.com/17933184/3c7a9c2e-c7c2-4149-a063-86ca91c4f1e1.jpg",
+    "precio": 32.99,
+    "pago": "",
+    "id_cj": "2116018286552477697",
+    "coste": 7.44
+  },
+  {
+    "nombre": "Rascador para gatos con base cuadrada",
+    "descripcion": "Un poste rascador resistente y estable para que tu gato cuide sus uñas. Su diseño de base cuadrada ofrece un soporte firme para el juego diario.",
+    "foto": "https://cf.cjdropshipping.com/17932320/caf4095d-8067-440d-b277-1155ccb55fd0.jpg",
+    "precio": 32.99,
+    "pago": "",
+    "id_cj": "2115718936487604226",
+    "coste": 7.44
+  }
+]
