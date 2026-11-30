@@ -1,0 +1,51 @@
+COLITAPET · PASOS PARA ABRIR LA TIENDA                                      30/11/2026
+==================================================================================
+Lo que ya está hecho (gratis): la web de la tienda (esta carpeta), sus páginas legales (aviso legal, condiciones de
+venta, envíos y devoluciones, formulario de desistimiento, privacidad) y Nuvia sabe buscar productos en CJ con
+almacén en España, calcularles el precio con beneficio y añadirlos a la tienda.
+
+Lo que tienes que hacer TÚ (te guío paso a paso):
+
+1. SUBIR LA TIENDA A INTERNET (gratis, 5 min)
+   - https://github.com/new  -> Repository name: colitapet -> Public -> Create repository.
+   - https://github.com/aabby837-star/colitapet/upload/main -> arrastra TODOS los archivos de esta carpeta
+     (menos este LEEME) -> Commit changes.
+   - Settings -> Pages -> Branch: main -> Save.
+   - Quedará en: https://aabby837-star.github.io/colitapet/  (de momento pone «Abrimos muy pronto»).
+
+2. CUENTA DE CJ DROPSHIPPING (gratis)
+   - Créala en https://cjdropshipping.com (botón Sign up).
+   - Saca la clave de API: en tu cuenta, «Authorization» o «API» -> genera la API Key y cópiala.
+   - Dile a Nuvia: «configura la tienda» y pégala en la ventanita (se guarda cifrada).
+   - Luego: «Nuvia, busca productos para la tienda de juguetes para perros» -> te deja un Excel con precios,
+     precio de venta y beneficio. «Nuvia, añade el producto 3 a la tienda».
+
+3. COBRAR CON STRIPE (abrirla es gratis; cobra ~1,5 % + 0,25 € por venta con tarjetas europeas)
+   - Créala en https://dashboard.stripe.com/register (necesita tus datos y tu cuenta del banco: eso lo pones tú).
+   - Por cada producto: «Enlaces de pago» -> Nuevo -> producto con el MISMO precio que te dice Nuvia ->
+     marca «Recoger la dirección de envío» y «Teléfono» -> crea el enlace.
+   - Dile a Nuvia el enlace o pégalo en productos.json en "pago" del producto.
+
+4. ANTES DE LA PRIMERA VENTA REAL (obligatorio)
+   - Alta en Hacienda (modelo 036/037) y como autónomo (RETA). Pregunta en una gestoría: la tarifa plana del primer
+     año ronda los 80-90 € al mes.
+   - Pídete TÚ una unidad de cada producto que vayas a vender (para ver que es bueno y cuánto tarda).
+
+   - Para que Nuvia vea las ventas: en Stripe -> Desarrolladores -> Claves de API -> «Crear clave restringida» ->
+     nombre «Nuvia» -> permisos de LECTURA en «Checkout Sessions» y «Payment Links» (lo demás: ninguno) -> crear.
+     Dile a Nuvia «configura Stripe» y pega esa clave (empieza por rk_). La clave secreta completa (sk_) NO.
+
+5. CUANDO ENTRE UN PEDIDO (primero cobras, después compras)
+   - Nuvia mira Stripe cada 5 minutos y te avisa en voz y por Telegram: «¡Venta en Colitapet! Pedido 1…».
+   - Dile «Nuvia, haz el pedido 1»: prepara el pedido en CJ con la dirección del cliente y el envío más barato desde
+     España, te dice cuánto cuesta y SOLO lo crea si dices «sí».
+   - Te abre tus pedidos de CJ: págalo ahí (con lo que cobraste) para que lo envíen.
+   - Cuando haya número de seguimiento, Nuvia te avisa. Dile «manda el seguimiento del pedido 1» y se lo envía al
+     cliente desde tu correo (te pregunta antes).
+   - «Nuvia, qué pedidos tengo» te enseña los pendientes. «Nuvia, hay ventas nuevas» mira Stripe al momento.
+   Nuvia NUNCA compra sola: comprar con tu dinero lo confirmas siempre tú.
+
+6. VENDER (gratis)
+   - TikTok/Instagram/Reels: vídeos cortos del producto en uso (pídele a Nuvia guiones: «encárgate de escribirme 5
+     guiones de TikTok para el producto X»).
+   - Pon el enlace de la tienda en tu perfil.

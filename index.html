@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Colitapet · Cosas bonitas para tu perro y tu gato</title>
+<meta name="description" content="Colitapet: juguetes, comederos, camas y accesorios para perros y gatos. Envío desde España en 3-7 días y 14 días para devolverlo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+
+<div class="cinta">🐾 Envío desde España en <b>3-7 días</b> · <b>14 días</b> para devolverlo · Pago seguro</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="24" r="9" fill="#F07A2E"/><circle cx="9" cy="14" r="4.5" fill="#F07A2E"/><circle cx="16" cy="8" r="4.5" fill="#F07A2E"/><circle cx="24" cy="8" r="4.5" fill="#F07A2E"/><circle cx="31" cy="14" r="4.5" fill="#F07A2E"/></svg>Colitapet</a>
+    <nav class="menu"><a href="#tienda">Tienda</a><a href="#preguntas">Preguntas</a><a href="envios-y-devoluciones.html">Envíos</a><a href="#contacto">Contacto</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Para que mueva <em>la colita</em> de felicidad.</h1>
+      <p>Juguetes, comederos, camas y accesorios para tu perro y tu gato, elegidos uno a uno y enviados desde España.</p>
+      <a class="boton" href="#tienda">Ver la tienda →</a>
+    </div>
+    <div class="dibujo" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><ellipse cx="100" cy="128" rx="58" ry="46" fill="#F07A2E"/><circle cx="100" cy="78" r="40" fill="#F79A5B"/><ellipse cx="70" cy="52" rx="14" ry="22" fill="#D9621A" transform="rotate(-20 70 52)"/><ellipse cx="130" cy="52" rx="14" ry="22" fill="#D9621A" transform="rotate(20 130 52)"/><circle cx="86" cy="76" r="5" fill="#2B2118"/><circle cx="114" cy="76" r="5" fill="#2B2118"/><ellipse cx="100" cy="92" rx="8" ry="6" fill="#2B2118"/><path d="M155 130 q30 -10 25 -40" stroke="#F07A2E" stroke-width="14" fill="none" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="ventajas">
+    <div><b>🚚 Envío desde España</b>Llega en 3-7 días laborables.</div>
+    <div><b>↩️ 14 días</b>Si no le gusta, lo devuelves.</div>
+    <div><b>🛡️ Garantía de 3 años</b>La que marca la ley española.</div>
+    <div><b>🔒 Pago seguro</b>Con tarjeta, Apple Pay o Google Pay.</div>
+  </div>
+</div>
+
+<section id="tienda">
+  <div class="wrap">
+    <h2>La tienda</h2>
+    <p class="sub">Lo que más les gusta a nuestros peludos.</p>
+    <div class="rejilla" id="productos"></div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Cuánto tarda en llegar?</summary><p>Enviamos desde almacenes en España: suele llegar en 3-7 días laborables. Cuando salga, te mandamos el número de seguimiento por correo.</p></details>
+    <details><summary>¿Y si no le gusta o llega mal?</summary><p>Tienes 14 días desde que lo recibes para devolverlo sin dar explicaciones. Si llega roto o defectuoso, te lo cambiamos o te devolvemos el dinero. Mira <a href="envios-y-devoluciones.html">envíos y devoluciones</a>.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>Con tarjeta, Apple Pay o Google Pay en una página de pago segura (Stripe). Nunca vemos ni guardamos los datos de tu tarjeta.</p></details>
+    <details><summary>¿Tenéis tienda física?</summary><p>No, somos una tienda solo online. Los productos salen directamente de los almacenes de nuestros proveedores en España.</p></details>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div class="wrap">
+    <div><b>Colitapet</b>Cosas bonitas para tu perro y tu gato.<br>¿Dudas? Escríbenos a <a href="mailto:aabby837@gmail.com" style="display:inline">aabby837@gmail.com</a></div>
+    <div><b>Compras</b><a href="envios-y-devoluciones.html">Envíos y devoluciones</a><a href="condiciones-de-venta.html">Condiciones de venta</a></div>
+    <div><b>Legal</b><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="desistimiento.html">Formulario de desistimiento</a></div>
+  </div>
+</footer>
+
+<script>
+/* Los productos están en productos.json (los prepara Nuvia con los datos de CJ Dropshipping).
+   Cada producto: {"nombre","descripcion","foto","precio","antes"(opcional),"pago"(enlace de pago de Stripe)} */
+(function(){
+  var caja = document.getElementById('productos');
+  function euros(n){ return Number(n).toLocaleString('es-ES', {style: 'currency', currency: 'EUR'}); }
+  function pintar(lista){
+    lista = (lista || []).filter(function(p){ return p && p.nombre && p.precio && p.pago; });
+    if (!lista.length) {
+      caja.innerHTML = '<div class="vacio" style="grid-column:1/-1"><b>Abrimos muy pronto 🐶🐱</b>Estamos eligiendo los mejores productos para tus peludos. Vuelve en unos días.</div>';
+      return;
+    }
+    caja.innerHTML = '';
+    lista.forEach(function(p){
+      var a = document.createElement('article');
+      a.className = 'producto';
+      a.innerHTML = '<div class="foto"><img loading="lazy" alt=""></div><div class="info"><h3></h3><p></p>' +
+        '<div class="precio"></div><a class="boton" target="_blank" rel="noopener">Comprar</a></div>';
+      a.querySelector('img').src = p.foto || '';
+      a.querySelector('img').alt = p.nombre;
+      a.querySelector('h3').textContent = p.nombre;
+      a.querySelector('p').textContent = p.descripcion || '';
+      var precio = a.querySelector('.precio');
+      precio.textContent = euros(p.precio);
+      if (p.antes && p.antes > p.precio) { var s = document.createElement('s'); s.textContent = euros(p.antes); precio.appendChild(s); }
+      a.querySelector('.boton').href = p.pago;
+      caja.appendChild(a);
+    });
+  }
+  fetch('productos.json?v=' + Date.now()).then(function(r){ return r.ok ? r.json() : []; }).then(pintar).catch(function(){ pintar([]); });
+})();
+</script>
+</html>
