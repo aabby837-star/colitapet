@@ -73,7 +73,7 @@
   var caja = document.getElementById('productos');
   function euros(n){ return Number(n).toLocaleString('es-ES', {style: 'currency', currency: 'EUR'}); }
   function pintar(lista){
-    lista = (lista || []).filter(function(p){ return p && p.nombre && p.precio && p.pago; });
+    lista = (lista || []).filter(function(p){ return p && p.nombre && p.precio; });
     if (!lista.length) {
       caja.innerHTML = '<div class="vacio" style="grid-column:1/-1"><b>Abrimos muy pronto 🐶🐱</b>Estamos eligiendo los mejores productos para tus peludos. Vuelve en unos días.</div>';
       return;
@@ -91,7 +91,9 @@
       var precio = a.querySelector('.precio');
       precio.textContent = euros(p.precio);
       if (p.antes && p.antes > p.precio) { var s = document.createElement('s'); s.textContent = euros(p.antes); precio.appendChild(s); }
-      a.querySelector('.boton').href = p.pago;
+      var boton = a.querySelector('.boton');
+      if (p.pago) { boton.href = p.pago; }
+      else { boton.textContent = 'Muy pronto'; boton.removeAttribute('target'); boton.style.opacity = '.55'; boton.style.pointerEvents = 'none'; }
       caja.appendChild(a);
     });
   }
